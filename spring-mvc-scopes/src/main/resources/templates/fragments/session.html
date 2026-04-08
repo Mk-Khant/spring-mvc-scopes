@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<body>
+<div th:fragment="session" class="card mb-3">
+<div class="card-header">
+	<h4>Session Value</h4>
+</div>
+	<div class="card-body">
+		<div class="mb-3">
+			<label class="card-text">Session Value</label>
+			<h4 class="card-text" th:text="${sessionValue}"></h4>
+		</div>
+		<form th:action="@{/session-value}" method="post">
+			<div class="mb-3">
+				<label >Session Value</label>
+				<input type="text" class="form-control"  name="sessionValue"/>
+			</div>
+			<input type="submit" value="Add Session Value" class="btn btn-primary w-100" />
+		</form>
+	</div>
+</div>
+</body>
+</html>

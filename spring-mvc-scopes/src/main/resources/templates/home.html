@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html th:replace="~{layout/masterLayout :: layout(~{::main})}" 
+xmlns:th="http://www.thymeleaf.org">
+
+<body>
+<main role="main">
+	<div class="container mt-5">
+		<div th:replace="~{fragments/request.html :: request}"></div>
+		<div th:replace="~{fragments/session.html :: session}"></div>
+		<div th:replace="~{fragments/application.html :: application}"></div>
+	</div>
+</main>
+</body>
+</html>
